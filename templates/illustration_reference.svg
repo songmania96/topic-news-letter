@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="한 가지 질문을, 대상과 관계로 보여 주세요">
+<title>한 가지 질문을, 대상과 관계로 보여 주세요</title><desc>재사용 가능한 그림 문법 예시 · 특정 논문이나 실제 실험 결과가 아님 설명용 개념도이며 실측 데이터나 원 논문 그림이 아닙니다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#358573"/></marker><marker id="goldarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bc955e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="520" fill="#f5f9f6" rx="14" stroke-width="1.5"/>
+<text x="34" y="30" fill="#358573" font-size="11" font-weight="700" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">CONCEPT NOTE</text>
+<text x="966" y="30" fill="#677d71" font-size="10" font-weight="400" text-anchor="end" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">SCHEMATIC · NOT EXPERIMENTAL DATA</text>
+<text x="34" y="72" fill="#23463f" font-size="26" font-weight="700" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">한 가지 질문을, 대상과 관계로 보여 주세요</text>
+<text x="34" y="101" fill="#677d71" font-size="15" font-weight="400" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">재사용 가능한 그림 문법 예시 · 특정 논문이나 실제 실험 결과가 아님</text>
+<text x="235" y="153" fill="#23463f" font-size="22" font-weight="700" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">비교 대상 A</text>
+<text x="760" y="153" fill="#23463f" font-size="22" font-weight="700" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">비교 대상 B</text>
+<path d="M135 300Q167 248 208 285Q255 251 335 298V328H135Z" fill="#dcebe1" stroke="#a9c4b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="215" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="263" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="303" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="195" cy="309" r="7" fill="#bc955e" stroke-width="2"/>
+<circle cx="270" cy="309" r="7" fill="#bc955e" stroke-width="2"/>
+<path d="M660 300Q692 248 733 285Q780 251 860 298V328H660Z" fill="#dcebe1" stroke="#a9c4b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="740" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="788" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="828" cy="272" r="16" fill="#358573" stroke="#ffffff" stroke-width="2"/>
+<circle cx="720" cy="309" r="7" fill="#bc955e" stroke-width="2"/>
+<circle cx="795" cy="309" r="7" fill="#bc955e" stroke-width="2"/>
+<line x1="365" y1="260" x2="625" y2="260" stroke="#358573" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="495" y="235" fill="#23463f" font-size="18" font-weight="400" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">비교할 관계 / 과정</text>
+<text x="235" y="362" fill="#23463f" font-size="16" font-weight="400" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">대상은 입자·시료·장치 등으로 표현</text>
+<text x="760" y="362" fill="#23463f" font-size="16" font-weight="400" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">배열과 크기는 측정값처럼 만들지 않기</text>
+<line x1="160" y1="415" x2="220" y2="415" stroke="#358573" stroke-width="2"/>
+<text x="237" y="421" fill="#23463f" font-size="16" font-weight="400" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">확인한 관계</text>
+<line x1="430" y1="415" x2="490" y2="415" stroke="#bc955e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="505" y="421" fill="#23463f" font-size="16" font-weight="400" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">? 해석·가설은 명시</text>
+<circle cx="790" cy="415" r="7" fill="#358573" stroke-width="2"/>
+<text x="807" y="421" fill="#23463f" font-size="16" font-weight="400" text-anchor="start" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">범례</text>
+<line x1="34" y1="468" x2="966" y2="468" stroke="#ceded3" stroke-width="1"/>
+<text x="500" y="495" fill="#677d71" font-size="14" font-weight="400" text-anchor="middle" font-family="&#x27;Malgun Gothic&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif">예시에서 보이는 배열은 교육용 기호 · 연구별 근거에 맞게 대상·화살표·한계 문구를 새로 작성</text>
+</svg>

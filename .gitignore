@@ -1,9 +1,26 @@
-# GitHub에 올리지 않을 파일: API 키, 개인 인증 정보, 임시 파일
+# 프로그램을 쓰면서 생기는 개인 자료입니다. 저장소에 올리지 마세요.
+manager_data/
+logs/
+staging/
+backups/
+private_papers/
+.trash/
+.news-trash/
+newsletters/*/
+newsletters/.*
+newsletters/automation.json
+newsletters/update_status.json
+newsletters/publication_history.json
+__pycache__/
+*.pyc
+.import-*/
+.write-*
+.DS_Store
+
+# 과제 템플릿 기본 항목: API 키, 개인 인증 정보, 임시 파일
 .env
 *.env
 credentials.json
 token.json
 client_secret*.json
-__pycache__/
 .ipynb_checkpoints/
-.DS_Store

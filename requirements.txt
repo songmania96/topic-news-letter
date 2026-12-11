@@ -1,3 +1,3 @@
-# 필요한 파이썬 패키지를 한 줄에 하나씩 씁니다. 예:
-# pandas
-# matplotlib
+# 기본 실행에는 설치할 패키지가 없습니다. Python 3.10 이상의 표준 라이브러리만 사용합니다.
+# 선택: 논문 질문 창에 PDF를 첨부해 읽으려면 아래 줄의 # 를 지우고 pip install -r requirements.txt 를 실행합니다.
+# pypdf

@@ -1,0 +1,20 @@
+{
+  "name": "내 관심 분야 뉴스",
+  "description": "화면에서 뉴스 종류, 관심 주제와 출처를 설정하세요.",
+  "kind": "research",
+  "focus_tags": [
+    "주제 설정 필요"
+  ],
+  "journal_note": "학술 논문 또는 일반 뉴스를 선택하고 우선 출처를 설정하세요.",
+  "allowed_journals": [
+    "설정 필요"
+  ],
+  "allowed_sources": [],
+  "excluded_dois": [],
+  "interest_reference_doi": null,
+  "journal_expansion": {
+    "enabled": false,
+    "years": 3,
+    "min_jif": 10
+  }
+}

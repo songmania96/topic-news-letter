@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-04",
+  "title": "내 관심 분야 일반 뉴스",
+  "summary": "날짜 슬롯에 표시할 실제 핵심 한 문장",
+  "intro_md": "### 오늘의 핵심\n\n실제 뉴스의 도입부로 교체하세요.",
+  "closing_md": "## 이번 근거가 바꾸는 연구 판단\n\n실제 결론으로 교체하세요.",
+  "provenance": {
+    "kind": "web_researched",
+    "note": "실제 확인한 자료 범위와 중복 검사 범위를 기록하세요."
+  },
+  "articles": [
+    {
+      "id": "01",
+      "category": "최근 소식 또는 재발견",
+      "title": "실제 기사 제목",
+      "published": "최초 온라인 공개일과 권호를 구분해 기록",
+      "read_scope": "실제 확인 범위를 기록",
+      "tags": [
+        "실제 핵심어"
+      ],
+      "body_md": "축약하지 않은 실제 기사 본문",
+      "illustration": "",
+      "illustration_alt": "그림의 핵심 설명",
+      "illustration_caption": "설명용 개념도 · 실측 데이터나 원본 figure가 아님",
+      "sources": [],
+      "source_title": "실제 원출처 제목",
+      "publisher": "실제 발행 기관 또는 매체",
+      "source_url": "https://example.org/replace-with-verified-source"
+    }
+  ],
+  "kind": "general"
+}

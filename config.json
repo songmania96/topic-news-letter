@@ -1,0 +1,23 @@
+{
+  "data_dir": "newsletters",
+  "manager": {
+    "enabled": true,
+    "onboarding_required": true
+  },
+  "paper_chat": {
+    "enabled": true,
+    "mobile_login": "",
+    "default_model": "",
+    "default_effort": ""
+  },
+  "schedule": {
+    "weekdays": [
+      0,
+      2,
+      4
+    ],
+    "hour": 9,
+    "minute": 0,
+    "timezone": "Asia/Seoul"
+  }
+}
